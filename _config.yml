@@ -1,0 +1,16 @@
+title: "NLP 1.2: Text to Vector Representations"
+author: "Maestría en Estadística Aplicada — Universidad del Norte"
+
+execute:
+  execute_notebooks: force
+  timeout: 120
+
+html:
+  use_issues_button: false
+  use_repository_button: false
+  use_edit_page_button: false
+
+parse:
+  myst_enable_extensions:
+    - dollarmath
+    - colon_fence

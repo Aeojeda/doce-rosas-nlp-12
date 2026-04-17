@@ -1,0 +1,10 @@
+format: jb-book
+root: intro
+chapters:
+  - file: notebooks/cap1_corpus
+  - file: notebooks/cap2_preprocessing
+  - file: notebooks/cap3_bow
+  - file: notebooks/cap4_tfidf
+  - file: notebooks/cap5_cosine
+  - file: notebooks/cap6_onehot
+  - file: notebooks/cap7_summary
